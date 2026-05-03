@@ -1,0 +1,100 @@
+/* Style global pour toute la page */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Barre de navigation en haut */
+header {
+    border-bottom: 1px solid #e8e6e6;
+    padding: 10px;
+    /* margin: 0px; */
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: rgb(20, 115, 193);
+    font-weight: bold;
+    font-size: 20px;
+    margin: 20px;
+}
+span{
+    color: black;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: black;
+    margin-left: 15px;
+}
+.nav-links a:hover{
+   animation: both;
+    color: rgb(20, 115, 193);
+}
+
+/* Conteneur principal */
+main {
+    width: 90%;
+    margin: 30px auto;
+}
+
+/* Zone pour taper la citation (Formulaire) */
+.form-container {
+    margin-bottom: 50px;
+}
+
+textarea, input {
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 15px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+}
+
+button {
+    background-color: black;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Barre de recherche et de tri */
+.filters {
+    margin-bottom: 20px;
+}
+
+.filters select, .filters input {
+    padding: 8px;
+    width: auto;
+    margin-right: 10px;
+}
+
+/* Style de chaque citation affichée */
+.quote-card {
+    border: 1px solid #eeeeee;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Les boutons de vote (pouces) */
+.actions {
+    display: flex;
+    gap: 15px;
+}
+
+.action-item {
+    cursor: pointer;
+    font-size: 18px;
+}
